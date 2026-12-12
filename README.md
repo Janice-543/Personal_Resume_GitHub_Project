@@ -1,59 +1,105 @@
 # 個人簡歷網站｜朱婕寧
 
-## 專案內容
-- `index.html`：網頁內容
-- `style.css`：版面與視覺樣式
-- `script.js`：手機版導覽選單與成果連結提示
-- `assets/`：照片及作品成果檔案
+## 一、專案簡介
 
-## 如何預覽
-1. 使用 VS Code 開啟整個 `Personal_Resume_GitHub_Project` 資料夾。
-2. 開啟 `index.html`。
-3. 可直接用瀏覽器開啟；若已安裝 VS Code Live Server，也可按右鍵選擇 Open with Live Server。
+本專案是個人簡歷網站，使用 HTML、CSS 與 JavaScript 製作，呈現個人基本資料、技能、學習經歷及作品成果。
 
-## 更換個人照片
-1. 將照片放進 `assets` 資料夾。
-2. 開啟 `index.html`，搜尋 `profile-placeholder.svg`。
-3. 將圖片路徑改成實際檔名，例如 `assets/myphoto.jpg`。
-4. 確認副檔名與檔案名稱完全一致。
+網站採用響應式設計，讓使用者可以透過電腦或手機瀏覽。
 
-## 加入作品成果檔案
-將成果 PDF 或照片放入 `assets/projects/`。目前預留的檔名：
-- `japanese-culture-report.pdf`
-- `service-learning.pdf`
-- `chemistry-report.pdf`
-- `tug-of-war.jpg`
+**網站網址：**  
+https://janice-543.github.io/Personal_Resume_GitHub_Project/
 
-如果檔名不同，請同步修改 `index.html` 中對應作品卡片的 `href`。
+**GitHub Repository：**  
+https://github.com/Janice-543/Personal_Resume_GitHub_Project
 
-## Git / GitHub 基本流程
-在 VS Code 終端機，確認目前位置是專案資料夾，再依序執行：
+## 二、專案檔案架構
 
-```bash
-git init
-git add .
-git commit -m "建立個人簡歷網站"
-git branch -M main
-```
+- `index.html`：網頁主要內容。
+- `style.css`：網頁版面與視覺樣式。
+- `script.js`：手機版導覽選單及互動功能。
+- `assets/`：個人照片及作品成果檔案。
+- `README.md`：專案說明與 Git 操作紀錄。
 
-在 GitHub 建立新的 Public repository（例如 `personal-resume`），再依照 GitHub 顯示的指示連結遠端儲存庫：
+## 三、使用技術與功能
 
-```bash
-git remote add origin https://github.com/Janice-543/personal-resume.git
-git push -u origin main
-```
+### 使用技術
+- HTML：建立網頁結構。
+- CSS：設計網頁版面、色彩及響應式樣式。
+- JavaScript：處理網頁互動功能。
+- Git / GitHub：進行版本控制及專案管理。
+- GitHub Pages：發布個人簡歷網站。
 
-若你的 repository 名稱或 GitHub 帳號不同，請替換上方網址。
+### 網站功能
+- 個人基本資料與自我介紹。
+- 技能項目展示。
+- 學習經歷時間軸。
+- 作品成果展示。
+- 手機與電腦版面調整。
+- 導覽選單及互動效果。
 
-## GitHub Pages
-1. 進入 GitHub 專案頁面。
-2. 選擇 Settings → Pages。
-3. 在 Build and deployment 選擇 Deploy from a branch。
-4. Branch 選 `main`，資料夾選 `/ (root)`，按 Save。
-5. 等待部署完成後，GitHub Pages 會提供網站網址。
+## 四、Git / GitHub 版本控制紀錄
 
-## 公開前檢查
-- 將 Email 範例改成自己願意公開的聯絡方式。
-- 確認照片是自己願意公開的照片。
-- 檢查 PDF、圖片中是否含有學號、電話、住址或其他不適合公開的個人資料。
-- 確認每一項作品介紹與成果檔案均為自己的真實經歷。
+本專案使用 Git 進行版本管理，並透過 GitHub 儲存程式碼。
+
+實作項目包含：
+
+- 建立及使用不同功能分支。
+- 透過 Pull Request 提交修改。
+- 將確認後的版本合併至 main 分支。
+- 使用 `git revert` 還原指定的修改，保留原始版本紀錄。
+
+### A/B Test：技能區塊設計比較
+
+本次針對網站的技能區塊進行兩種呈現方式的測試。
+
+**A 版本：技能進度條（Skills Progress Bars）**
+- 使用進度條呈現技能熟悉程度。
+- 可以透過視覺比例快速了解各項技能的程度。
+- 使用分支：`feature/skills-bars`
+- Pull Request：#2
+- 結果：已合併至 main。
+
+**B 版本：技能標籤雲（Skills Tag Cloud）**
+- 使用文字標籤呈現不同技能。
+- 版面較簡潔，可以同時展示多項技能。
+- 使用分支：`feature/skills-tags`
+- Pull Request：#1
+- 結果：保留為開啟狀態，未合併至 main。
+
+**最終採用版本與原因：**
+
+最後採用 A 版本的技能進度條設計。相較於標籤雲，進度條除了列出技能名稱，也能呈現技能熟悉程度，讓瀏覽者更容易了解目前的學習情況。因此選擇將 A 版本合併至 main 分支。
+
+## 五、Git Revert 操作紀錄
+
+本次實作使用 `git revert` 還原先前對技能區塊描述所做的修改。
+
+由於希望保留原本的 Commit 歷史紀錄，因此使用 `git revert` 建立新的還原 Commit，而不是刪除原本的 Commit。
+
+- 被還原的 Commit：`918b82c`
+- Revert Commit：`a809f2d`
+- 原始 Commit 訊息：`Modify skills section description for clarity`
+- 還原後 Commit 訊息：`Revert "Modify skills section description for clarity"`
+
+這次操作保留了原始修改紀錄，也讓版本回復的過程能夠在 Git 歷史中查看。
+
+## 六、GitHub Pages 部署
+
+本專案使用 GitHub Pages 發布網站。
+
+部署設定如下：
+
+- Source：Deploy from a branch
+- Branch：`main`
+- Folder：`/(root)`
+- Repository Visibility：Public
+
+網站部署完成後，可以透過 GitHub Pages 網址公開瀏覽。
+
+## 七、公開前檢查
+
+- 確認個人照片及聯絡資訊是否適合公開。
+- 確認作品介紹與實際經歷相符。
+- 確認 PDF 與圖片連結可以正常開啟。
+- 檢查檔案中是否包含不適合公開的個人資料。
+- 確認網站在電腦及手機上都能正常瀏覽。
