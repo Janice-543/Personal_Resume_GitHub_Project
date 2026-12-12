@@ -103,3 +103,6 @@ https://github.com/Janice-543/Personal_Resume_GitHub_Project
 - 確認 PDF 與圖片連結可以正常開啟。
 - 檢查檔案中是否包含不適合公開的個人資料。
 - 確認網站在電腦及手機上都能正常瀏覽。
+---
+
+我在這次作業中使用 git revert 回復某個 commit（`918b82c`），原因是先前修改了技能區塊的描述文字，為了在保留完整 Commit 歷史紀錄的前提下撤銷該次修改，因此建立新的還原 Commit（`a809f2d`）進行版本回復。
