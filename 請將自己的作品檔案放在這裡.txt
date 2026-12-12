@@ -1,1 +1,0 @@
-請將實際的 PDF 或照片放在此資料夾，並依 README.md 說明更新 index.html 中的檔案連結。
