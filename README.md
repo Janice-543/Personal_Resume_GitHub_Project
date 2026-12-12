@@ -106,3 +106,5 @@ https://github.com/Janice-543/Personal_Resume_GitHub_Project
 ---
 
 我在這次作業中使用 git revert 回復某個 commit（`918b82c`），原因是先前修改了技能區塊的描述文字，為了在保留完整 Commit 歷史紀錄的前提下撤銷該次修改，因此建立新的還原 Commit（`a809f2d`）進行版本回復。
+
+**A/B 版本採用說明：** 本次測試 eature/skills-bars（PR #2）與 eature/skills-tags（PR #1）兩種技能呈現方式，最終採用 A 版進度條並合併至 main，原因是進度條能同時呈現技能項目與熟悉程度；B 版標籤雲則保留 PR 開啟未合併，以維持版面資訊的完整度。
